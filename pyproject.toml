@@ -1,0 +1,15 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+[project]
+name = "spritepagepacker"
+version = "0.1.0"
+description = "Offline PNG sprite atlas packer with deterministic layout, padding and pixel extrusion"
+requires-python = ">=3.10"
+dependencies = ["Pillow>=10,<14"]
+license = {file = "LICENSE"}
+readme = "README.md"
+[project.scripts]
+spritepagepacker = "spritepagepacker.cli:main"
+[tool.setuptools]
+packages = ["spritepagepacker"]
